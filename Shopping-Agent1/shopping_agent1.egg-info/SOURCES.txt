@@ -1,0 +1,12 @@
+README.md
+pyproject.toml
+shopping_agent1/__init__.py
+shopping_agent1/agent.py
+shopping_agent1/database.py
+shopping_agent1.egg-info/PKG-INFO
+shopping_agent1.egg-info/SOURCES.txt
+shopping_agent1.egg-info/dependency_links.txt
+shopping_agent1.egg-info/requires.txt
+shopping_agent1.egg-info/top_level.txt
+tests/test_database.py
+tests/test_guardrails.py
